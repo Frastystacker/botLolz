@@ -1,0 +1,1095 @@
+13:09:34 [INFO] __main__ - LolzLoader Support Bot started
+13:09:34 [INFO] __main__ - Admins: 1 | Security: active
+13:09:34 [INFO] aiogram.dispatcher - Start polling
+13:09:34 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+13:09:40 [INFO] aiogram.event - Update id=521253269 is handled. Duration 358 ms by bot id=8686261962
+13:11:40 [INFO] __main__ - LolzLoader Support Bot started
+13:11:40 [INFO] __main__ - Admins: 2 | Security: active
+13:11:40 [INFO] aiogram.dispatcher - Start polling
+13:11:40 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+13:11:44 [INFO] aiogram.event - Update id=521253270 is handled. Duration 327 ms by bot id=8686261962
+13:11:47 [INFO] aiogram.event - Update id=521253271 is handled. Duration 78 ms by bot id=8686261962
+13:12:17 [INFO] aiogram.event - Update id=521253272 is handled. Duration 313 ms by bot id=8686261962
+13:12:18 [INFO] aiogram.event - Update id=521253273 is handled. Duration 93 ms by bot id=8686261962
+13:12:25 [INFO] aiogram.event - Update id=521253274 is handled. Duration 186 ms by bot id=8686261962
+13:12:27 [INFO] aiogram.event - Update id=521253275 is handled. Duration 171 ms by bot id=8686261962
+13:12:31 [INFO] aiogram.event - Update id=521253276 is handled. Duration 406 ms by bot id=8686261962
+13:12:32 [INFO] aiogram.event - Update id=521253277 is handled. Duration 78 ms by bot id=8686261962
+13:12:43 [INFO] aiogram.event - Update id=521253278 is handled. Duration 218 ms by bot id=8686261962
+13:12:45 [INFO] aiogram.event - Update id=521253279 is handled. Duration 640 ms by bot id=8686261962
+13:12:49 [INFO] aiogram.event - Update id=521253280 is handled. Duration 218 ms by bot id=8686261962
+13:12:51 [INFO] aiogram.event - Update id=521253281 is handled. Duration 156 ms by bot id=8686261962
+13:12:53 [INFO] aiogram.event - Update id=521253282 is handled. Duration 280 ms by bot id=8686261962
+13:12:59 [INFO] aiogram.event - Update id=521253283 is handled. Duration 250 ms by bot id=8686261962
+13:13:07 [INFO] aiogram.event - Update id=521253284 is handled. Duration 422 ms by bot id=8686261962
+13:13:10 [INFO] aiogram.event - Update id=521253285 is handled. Duration 344 ms by bot id=8686261962
+13:15:45 [INFO] aiogram.dispatcher - Polling stopped
+13:15:45 [INFO] aiogram.dispatcher - Polling stopped for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+13:15:51 [INFO] __main__ - LolzLoader Support Bot started
+13:15:51 [INFO] __main__ - Admins: 2 | Security: active
+13:15:51 [INFO] aiogram.dispatcher - Start polling
+13:15:51 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+13:15:59 [INFO] aiogram.event - Update id=521253286 is handled. Duration 343 ms by bot id=8686261962
+13:16:01 [INFO] aiogram.event - Update id=521253287 is handled. Duration 78 ms by bot id=8686261962
+13:16:06 [INFO] aiogram.event - Update id=521253288 is handled. Duration 108 ms by bot id=8686261962
+13:16:08 [INFO] aiogram.event - Update id=521253289 is handled. Duration 233 ms by bot id=8686261962
+13:16:11 [INFO] aiogram.event - Update id=521253290 is handled. Duration 235 ms by bot id=8686261962
+13:16:13 [INFO] aiogram.event - Update id=521253291 is handled. Duration 656 ms by bot id=8686261962
+13:16:18 [INFO] aiogram.event - Update id=521253292 is handled. Duration 359 ms by bot id=8686261962
+13:16:29 [INFO] aiogram.dispatcher - Polling stopped
+13:16:29 [INFO] aiogram.dispatcher - Polling stopped for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+13:22:53 [INFO] __main__ - LolzLoader Support Bot started
+13:22:53 [INFO] __main__ - Admins: 2 | Security: active
+13:22:53 [INFO] aiogram.dispatcher - Start polling
+13:22:53 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+13:22:54 [INFO] aiogram.event - Update id=521253293 is handled. Duration 250 ms by bot id=8686261962
+13:27:32 [INFO] __main__ - LolzLoader Support Bot started
+13:27:32 [INFO] __main__ - Admins: 2 | Security: active
+13:27:32 [INFO] aiogram.dispatcher - Start polling
+13:27:32 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+13:27:32 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+13:27:32 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+13:27:36 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+13:27:36 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+13:27:37 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+13:27:37 [WARNING] aiogram.dispatcher - Sleep for 1.316640 seconds and try again... (tryings = 1, bot id = 8686261962)
+13:27:39 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+13:27:39 [INFO] aiogram.event - Update id=521253294 is handled. Duration 327 ms by bot id=8686261962
+13:27:41 [INFO] aiogram.dispatcher - Connection established (tryings = 2, bot id = 8686261962)
+13:27:41 [INFO] aiogram.event - Update id=521253295 is handled. Duration 218 ms by bot id=8686261962
+13:27:42 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+13:27:42 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+13:27:43 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+13:27:43 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+13:27:47 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+13:27:47 [WARNING] aiogram.dispatcher - Sleep for 1.338513 seconds and try again... (tryings = 1, bot id = 8686261962)
+13:27:48 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+13:27:48 [WARNING] aiogram.dispatcher - Sleep for 1.272327 seconds and try again... (tryings = 1, bot id = 8686261962)
+13:27:50 [INFO] aiogram.dispatcher - Connection established (tryings = 2, bot id = 8686261962)
+13:27:50 [INFO] aiogram.event - Update id=521253296 is not handled. Duration 0 ms by bot id=8686261962
+13:27:53 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+13:27:53 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+13:27:54 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+13:27:54 [WARNING] aiogram.dispatcher - Sleep for 1.593951 seconds and try again... (tryings = 2, bot id = 8686261962)
+13:27:58 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+13:27:58 [WARNING] aiogram.dispatcher - Sleep for 1.347025 seconds and try again... (tryings = 1, bot id = 8686261962)
+13:28:00 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+13:28:00 [WARNING] aiogram.dispatcher - Sleep for 2.197302 seconds and try again... (tryings = 3, bot id = 8686261962)
+13:28:05 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+13:28:05 [WARNING] aiogram.dispatcher - Sleep for 1.802418 seconds and try again... (tryings = 2, bot id = 8686261962)
+13:28:07 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+13:28:07 [WARNING] aiogram.dispatcher - Sleep for 2.852850 seconds and try again... (tryings = 4, bot id = 8686261962)
+13:28:20 [INFO] aiogram.dispatcher - Connection established (tryings = 5, bot id = 8686261962)
+13:28:25 [INFO] __main__ - LolzLoader Support Bot started
+13:28:25 [INFO] __main__ - Admins: 2 | Security: active
+13:28:25 [INFO] aiogram.dispatcher - Start polling
+13:28:25 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+13:28:26 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+13:28:26 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+13:28:30 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+13:28:30 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+13:28:31 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+13:28:31 [WARNING] aiogram.dispatcher - Sleep for 1.383304 seconds and try again... (tryings = 1, bot id = 8686261962)
+13:28:35 [INFO] aiogram.dispatcher - Connection established (tryings = 2, bot id = 8686261962)
+13:28:35 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+13:28:35 [WARNING] aiogram.dispatcher - Sleep for 1.340814 seconds and try again... (tryings = 1, bot id = 8686261962)
+13:28:35 [INFO] aiogram.event - Update id=521253297 is handled. Duration 218 ms by bot id=8686261962
+13:28:37 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+13:28:37 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+13:28:37 [INFO] aiogram.dispatcher - Connection established (tryings = 2, bot id = 8686261962)
+13:28:38 [INFO] aiogram.event - Update id=521253298 is handled. Duration 343 ms by bot id=8686261962
+13:28:40 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+13:28:40 [INFO] aiogram.event - Update id=521253299 is not handled. Duration 0 ms by bot id=8686261962
+13:28:41 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+13:28:41 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+13:28:42 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+13:28:42 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+13:28:45 [INFO] aiogram.dispatcher - Polling stopped
+13:28:45 [INFO] aiogram.dispatcher - Polling stopped for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+13:28:53 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+13:29:38 [INFO] __main__ - LolzLoader Support Bot started
+13:29:38 [INFO] __main__ - Admins: 2 | Security: active
+13:29:38 [INFO] aiogram.dispatcher - Start polling
+13:29:39 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+13:29:40 [INFO] aiogram.event - Update id=521253300 is not handled. Duration 0 ms by bot id=8686261962
+13:29:44 [INFO] aiogram.event - Update id=521253301 is handled. Duration 328 ms by bot id=8686261962
+13:29:46 [INFO] aiogram.event - Update id=521253302 is handled. Duration 203 ms by bot id=8686261962
+13:29:47 [INFO] aiogram.event - Update id=521253303 is handled. Duration 375 ms by bot id=8686261962
+13:29:54 [INFO] aiogram.event - Update id=521253304 is handled. Duration 94 ms by bot id=8686261962
+13:29:55 [INFO] aiogram.event - Update id=521253305 is handled. Duration 109 ms by bot id=8686261962
+13:29:59 [INFO] aiogram.event - Update id=521253306 is handled. Duration 281 ms by bot id=8686261962
+13:30:01 [INFO] aiogram.event - Update id=521253307 is handled. Duration 468 ms by bot id=8686261962
+13:30:03 [INFO] aiogram.event - Update id=521253308 is handled. Duration 281 ms by bot id=8686261962
+13:30:08 [INFO] aiogram.event - Update id=521253309 is handled. Duration 202 ms by bot id=8686261962
+13:30:14 [INFO] aiogram.event - Update id=521253310 is handled. Duration 281 ms by bot id=8686261962
+13:30:18 [INFO] aiogram.event - Update id=521253311 is handled. Duration 171 ms by bot id=8686261962
+13:30:30 [INFO] aiogram.event - Update id=521253312 is handled. Duration 139 ms by bot id=8686261962
+13:30:32 [INFO] aiogram.event - Update id=521253313 is handled. Duration 282 ms by bot id=8686261962
+13:35:24 [INFO] __main__ - LolzLoader Support Bot started
+13:35:24 [INFO] __main__ - Admins: 2 | Security: active
+13:35:24 [INFO] aiogram.dispatcher - Start polling
+13:35:24 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+13:54:13 [INFO] aiogram.event - Update id=521253314 is handled. Duration 328 ms by bot id=8686261962
+13:54:17 [INFO] aiogram.event - Update id=521253315 is handled. Duration 187 ms by bot id=8686261962
+13:54:20 [INFO] aiogram.event - Update id=521253316 is handled. Duration 327 ms by bot id=8686261962
+13:54:23 [INFO] aiogram.event - Update id=521253317 is handled. Duration 593 ms by bot id=8686261962
+13:54:27 [INFO] aiogram.event - Update id=521253318 is handled. Duration 233 ms by bot id=8686261962
+13:54:28 [INFO] aiogram.event - Update id=521253319 is handled. Duration 233 ms by bot id=8686261962
+13:54:36 [INFO] aiogram.event - Update id=521253320 is handled. Duration 484 ms by bot id=8686261962
+13:54:38 [INFO] aiogram.event - Update id=521253321 is handled. Duration 156 ms by bot id=8686261962
+13:54:40 [INFO] aiogram.event - Update id=521253322 is handled. Duration 250 ms by bot id=8686261962
+13:54:45 [INFO] aiogram.event - Update id=521253323 is handled. Duration 156 ms by bot id=8686261962
+13:54:47 [WARNING] security - ⏱ TEMP BAN: user 7897732491 for 300s | reason: admin ban by 8525396766
+13:54:47 [INFO] aiogram.event - Update id=521253324 is handled. Duration 218 ms by bot id=8686261962
+13:54:48 [INFO] aiogram.event - Update id=521253325 is handled. Duration 141 ms by bot id=8686261962
+14:18:30 [INFO] aiogram.event - Update id=521253326 is handled. Duration 281 ms by bot id=8686261962
+15:23:28 [INFO] aiogram.event - Update id=521253327 is handled. Duration 313 ms by bot id=8686261962
+15:23:34 [INFO] aiogram.event - Update id=521253328 is handled. Duration 359 ms by bot id=8686261962
+15:23:38 [INFO] aiogram.event - Update id=521253329 is handled. Duration 296 ms by bot id=8686261962
+15:23:45 [INFO] aiogram.event - Update id=521253330 is handled. Duration 968 ms by bot id=8686261962
+15:24:20 [INFO] aiogram.event - Update id=521253331 is handled. Duration 764 ms by bot id=8686261962
+15:27:18 [INFO] aiogram.event - Update id=521253332 is handled. Duration 375 ms by bot id=8686261962
+15:27:34 [INFO] aiogram.event - Update id=521253333 is handled. Duration 280 ms by bot id=8686261962
+15:27:54 [INFO] aiogram.event - Update id=521253334 is handled. Duration 625 ms by bot id=8686261962
+15:35:02 [INFO] aiogram.event - Update id=521253335 is handled. Duration 266 ms by bot id=8686261962
+15:35:16 [INFO] aiogram.event - Update id=521253336 is handled. Duration 218 ms by bot id=8686261962
+15:35:22 [INFO] aiogram.event - Update id=521253337 is handled. Duration 889 ms by bot id=8686261962
+15:37:04 [INFO] aiogram.event - Update id=521253338 is handled. Duration 500 ms by bot id=8686261962
+15:37:23 [INFO] aiogram.event - Update id=521253339 is handled. Duration 312 ms by bot id=8686261962
+15:38:07 [INFO] aiogram.event - Update id=521253340 is handled. Duration 391 ms by bot id=8686261962
+15:38:37 [INFO] aiogram.event - Update id=521253341 is handled. Duration 468 ms by bot id=8686261962
+15:38:41 [INFO] aiogram.event - Update id=521253342 is handled. Duration 327 ms by bot id=8686261962
+15:51:17 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+15:51:17 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+15:51:28 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+15:51:38 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+15:51:38 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+15:51:49 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+15:58:54 [INFO] aiogram.event - Update id=521253343 is handled. Duration 516 ms by bot id=8686261962
+15:58:57 [INFO] aiogram.event - Update id=521253344 is handled. Duration 157 ms by bot id=8686261962
+15:59:10 [INFO] aiogram.event - Update id=521253345 is handled. Duration 343 ms by bot id=8686261962
+15:59:18 [INFO] aiogram.event - Update id=521253346 is handled. Duration 156 ms by bot id=8686261962
+15:59:28 [INFO] aiogram.event - Update id=521253347 is handled. Duration 93 ms by bot id=8686261962
+16:00:24 [INFO] aiogram.event - Update id=521253348 is handled. Duration 969 ms by bot id=8686261962
+16:01:24 [INFO] aiogram.event - Update id=521253349 is handled. Duration 592 ms by bot id=8686261962
+16:01:26 [WARNING] __main__ - Notify user: Telegram server says - Forbidden: bot was blocked by the user
+16:01:27 [INFO] aiogram.event - Update id=521253350 is handled. Duration 233 ms by bot id=8686261962
+16:01:29 [INFO] aiogram.event - Update id=521253351 is handled. Duration 312 ms by bot id=8686261962
+16:01:35 [INFO] aiogram.event - Update id=521253352 is handled. Duration 1610 ms by bot id=8686261962
+16:05:20 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+16:05:20 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+16:05:31 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+16:33:25 [INFO] aiogram.event - Update id=521253353 is handled. Duration 171 ms by bot id=8686261962
+19:18:33 [INFO] __main__ - LolzLoader Support Bot started
+19:18:33 [INFO] __main__ - Admins: 2 | Security: active
+19:18:33 [INFO] aiogram.dispatcher - Start polling
+19:18:33 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+19:19:03 [INFO] __main__ - LolzLoader Support Bot started
+19:19:03 [INFO] __main__ - Admins: 2 | Security: active
+19:19:03 [INFO] aiogram.dispatcher - Start polling
+19:19:04 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+22:21:27 [INFO] aiogram.event - Update id=521253354 is handled. Duration 266 ms by bot id=8686261962
+22:28:19 [INFO] aiogram.event - Update id=521253355 is handled. Duration 202 ms by bot id=8686261962
+22:28:24 [INFO] aiogram.event - Update id=521253356 is handled. Duration 453 ms by bot id=8686261962
+22:28:27 [INFO] aiogram.event - Update id=521253357 is handled. Duration 468 ms by bot id=8686261962
+22:28:30 [INFO] aiogram.event - Update id=521253358 is handled. Duration 156 ms by bot id=8686261962
+22:28:32 [INFO] aiogram.event - Update id=521253359 is handled. Duration 281 ms by bot id=8686261962
+22:28:36 [INFO] aiogram.event - Update id=521253360 is handled. Duration 297 ms by bot id=8686261962
+22:28:36 [INFO] aiogram.event - Update id=521253361 is handled. Duration 203 ms by bot id=8686261962
+22:28:44 [INFO] aiogram.event - Update id=521253362 is handled. Duration 171 ms by bot id=8686261962
+22:28:45 [INFO] aiogram.event - Update id=521253363 is handled. Duration 156 ms by bot id=8686261962
+22:28:54 [INFO] aiogram.event - Update id=521253364 is handled. Duration 77 ms by bot id=8686261962
+22:28:56 [WARNING] security - ⏱ TEMP BAN: user 6382333396 for 300s | reason: admin ban by 8688855676
+22:28:56 [INFO] aiogram.event - Update id=521253365 is handled. Duration 172 ms by bot id=8686261962
+22:29:02 [INFO] aiogram.event - Update id=521253366 is handled. Duration 78 ms by bot id=8686261962
+22:29:09 [INFO] aiogram.event - Update id=521253367 is handled. Duration 77 ms by bot id=8686261962
+22:29:11 [INFO] aiogram.event - Update id=521253368 is handled. Duration 77 ms by bot id=8686261962
+22:29:19 [INFO] security - ✅ UNBANNED: user 6382333396
+22:29:19 [INFO] aiogram.event - Update id=521253369 is handled. Duration 93 ms by bot id=8686261962
+22:29:24 [INFO] aiogram.event - Update id=521253370 is handled. Duration 311 ms by bot id=8686261962
+22:29:29 [INFO] aiogram.event - Update id=521253371 is handled. Duration 141 ms by bot id=8686261962
+22:29:31 [INFO] aiogram.event - Update id=521253372 is handled. Duration 186 ms by bot id=8686261962
+22:29:35 [INFO] aiogram.event - Update id=521253373 is handled. Duration 280 ms by bot id=8686261962
+22:29:38 [INFO] aiogram.event - Update id=521253374 is handled. Duration 156 ms by bot id=8686261962
+22:29:41 [INFO] aiogram.event - Update id=521253375 is handled. Duration 203 ms by bot id=8686261962
+22:29:54 [INFO] aiogram.event - Update id=521253376 is handled. Duration 312 ms by bot id=8686261962
+22:29:58 [INFO] aiogram.event - Update id=521253377 is handled. Duration 141 ms by bot id=8686261962
+22:30:02 [WARNING] security - Content blocked from 8688855676: reason=links_not_allowed
+22:30:02 [INFO] aiogram.event - Update id=521253378 is handled. Duration 77 ms by bot id=8686261962
+22:30:11 [INFO] aiogram.event - Update id=521253379 is handled. Duration 186 ms by bot id=8686261962
+22:51:27 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+22:51:27 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+22:51:28 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Отказано в доступе]
+22:51:28 [WARNING] aiogram.dispatcher - Sleep for 1.392082 seconds and try again... (tryings = 1, bot id = 8686261962)
+22:51:30 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Отказано в доступе]
+22:51:30 [WARNING] aiogram.dispatcher - Sleep for 1.840097 seconds and try again... (tryings = 2, bot id = 8686261962)
+22:51:32 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Отказано в доступе]
+22:51:32 [WARNING] aiogram.dispatcher - Sleep for 2.319320 seconds and try again... (tryings = 3, bot id = 8686261962)
+22:51:44 [INFO] aiogram.dispatcher - Connection established (tryings = 4, bot id = 8686261962)
+23:16:45 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+23:16:45 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+23:16:57 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+23:16:57 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+23:16:57 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+23:16:59 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+23:16:59 [WARNING] aiogram.dispatcher - Sleep for 1.165697 seconds and try again... (tryings = 1, bot id = 8686261962)
+23:17:12 [INFO] aiogram.dispatcher - Connection established (tryings = 2, bot id = 8686261962)
+23:18:56 [INFO] aiogram.event - Update id=521253380 is handled. Duration 1266 ms by bot id=8686261962
+23:23:40 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+23:23:40 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+23:23:51 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+23:34:09 [INFO] aiogram.event - Update id=521253381 is not handled. Duration 0 ms by bot id=8686261962
+23:45:23 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+23:45:23 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+23:45:24 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Отказано в доступе]
+23:45:24 [WARNING] aiogram.dispatcher - Sleep for 1.267142 seconds and try again... (tryings = 1, bot id = 8686261962)
+23:45:25 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Отказано в доступе]
+23:45:25 [WARNING] aiogram.dispatcher - Sleep for 1.574541 seconds and try again... (tryings = 2, bot id = 8686261962)
+23:45:27 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Отказано в доступе]
+23:45:27 [WARNING] aiogram.dispatcher - Sleep for 2.058381 seconds and try again... (tryings = 3, bot id = 8686261962)
+23:45:39 [INFO] aiogram.dispatcher - Connection established (tryings = 4, bot id = 8686261962)
+00:06:49 [INFO] __main__ - LolzLoader Support Bot started
+00:06:49 [INFO] __main__ - Admins: 2 | Security: active
+00:06:49 [INFO] aiogram.dispatcher - Start polling
+00:06:49 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+00:08:35 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+00:08:35 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+00:08:46 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+03:11:18 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+03:11:18 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+03:11:19 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+03:11:19 [WARNING] aiogram.dispatcher - Sleep for 1.208362 seconds and try again... (tryings = 1, bot id = 8686261962)
+03:11:20 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+03:11:20 [WARNING] aiogram.dispatcher - Sleep for 1.586462 seconds and try again... (tryings = 2, bot id = 8686261962)
+03:11:22 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+03:11:22 [WARNING] aiogram.dispatcher - Sleep for 2.063137 seconds and try again... (tryings = 3, bot id = 8686261962)
+03:11:52 [INFO] aiogram.dispatcher - Connection established (tryings = 4, bot id = 8686261962)
+10:24:15 [INFO] __main__ - LolzLoader Support Bot started
+10:24:15 [INFO] __main__ - Admins: 2 | Security: active
+10:24:15 [INFO] aiogram.dispatcher - Start polling
+10:24:17 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+10:24:17 [INFO] aiogram.event - Update id=521253382 is handled. Duration 625 ms by bot id=8686261962
+10:24:17 [INFO] aiogram.event - Update id=521253383 is handled. Duration 485 ms by bot id=8686261962
+10:24:18 [INFO] aiogram.event - Update id=521253384 is handled. Duration 516 ms by bot id=8686261962
+10:30:20 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+10:30:21 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+10:30:32 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+10:54:19 [INFO] aiogram.event - Update id=521253385 is handled. Duration 266 ms by bot id=8686261962
+10:54:22 [INFO] aiogram.event - Update id=521253386 is handled. Duration 608 ms by bot id=8686261962
+10:54:24 [INFO] aiogram.event - Update id=521253387 is handled. Duration 94 ms by bot id=8686261962
+10:54:25 [INFO] aiogram.event - Update id=521253388 is handled. Duration 94 ms by bot id=8686261962
+10:54:29 [INFO] aiogram.event - Update id=521253389 is handled. Duration 217 ms by bot id=8686261962
+10:54:34 [INFO] aiogram.event - Update id=521253390 is handled. Duration 141 ms by bot id=8686261962
+10:54:34 [INFO] aiogram.event - Update id=521253391 is handled. Duration 94 ms by bot id=8686261962
+10:54:34 [INFO] aiogram.event - Update id=521253392 is handled. Duration 94 ms by bot id=8686261962
+10:54:34 [INFO] security - ⚠️ Rate limit: user 8688855676 (6 msgs/10s)
+10:54:35 [INFO] aiogram.event - Update id=521253393 is handled. Duration 108 ms by bot id=8686261962
+10:54:35 [INFO] security - ⚠️ Rate limit: user 8688855676 (7 msgs/10s)
+10:54:35 [INFO] aiogram.event - Update id=521253394 is handled. Duration 77 ms by bot id=8686261962
+10:54:35 [INFO] security - ⚠️ Rate limit: user 8688855676 (8 msgs/10s)
+10:54:35 [INFO] aiogram.event - Update id=521253395 is handled. Duration 77 ms by bot id=8686261962
+10:54:35 [INFO] security - ⚠️ Rate limit: user 8688855676 (9 msgs/10s)
+10:54:35 [INFO] aiogram.event - Update id=521253396 is handled. Duration 77 ms by bot id=8686261962
+10:54:35 [INFO] security - ⚠️ Rate limit: user 8688855676 (10 msgs/10s)
+10:54:35 [INFO] aiogram.event - Update id=521253397 is handled. Duration 77 ms by bot id=8686261962
+11:18:12 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+11:18:12 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+11:18:13 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Отказано в доступе]
+11:18:13 [WARNING] aiogram.dispatcher - Sleep for 1.340105 seconds and try again... (tryings = 1, bot id = 8686261962)
+11:18:15 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Отказано в доступе]
+11:18:15 [WARNING] aiogram.dispatcher - Sleep for 1.696647 seconds and try again... (tryings = 2, bot id = 8686261962)
+11:18:16 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Отказано в доступе]
+11:18:16 [WARNING] aiogram.dispatcher - Sleep for 2.141568 seconds and try again... (tryings = 3, bot id = 8686261962)
+11:18:29 [INFO] aiogram.dispatcher - Connection established (tryings = 4, bot id = 8686261962)
+11:46:35 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+11:46:35 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+11:46:46 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+12:55:27 [INFO] aiogram.event - Update id=521253398 is handled. Duration 328 ms by bot id=8686261962
+12:55:29 [INFO] aiogram.event - Update id=521253399 is handled. Duration 593 ms by bot id=8686261962
+12:56:02 [INFO] aiogram.event - Update id=521253400 is handled. Duration 359 ms by bot id=8686261962
+13:05:23 [INFO] aiogram.event - Update id=521253401 is handled. Duration 186 ms by bot id=8686261962
+13:05:44 [INFO] aiogram.event - Update id=521253402 is handled. Duration 234 ms by bot id=8686261962
+13:06:21 [INFO] aiogram.event - Update id=521253403 is handled. Duration 343 ms by bot id=8686261962
+16:06:29 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+16:06:29 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+16:06:40 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+16:18:49 [INFO] aiogram.event - Update id=521253404 is not handled. Duration 0 ms by bot id=8686261962
+16:18:51 [INFO] aiogram.event - Update id=521253405 is handled. Duration 186 ms by bot id=8686261962
+16:18:53 [INFO] aiogram.event - Update id=521253406 is handled. Duration 92 ms by bot id=8686261962
+16:18:57 [INFO] aiogram.event - Update id=521253407 is handled. Duration 140 ms by bot id=8686261962
+16:19:01 [INFO] aiogram.event - Update id=521253408 is handled. Duration 562 ms by bot id=8686261962
+16:19:46 [INFO] aiogram.event - Update id=521253409 is handled. Duration 686 ms by bot id=8686261962
+16:19:54 [INFO] aiogram.event - Update id=521253410 is handled. Duration 140 ms by bot id=8686261962
+16:20:01 [INFO] aiogram.event - Update id=521253411 is handled. Duration 203 ms by bot id=8686261962
+16:20:16 [INFO] aiogram.event - Update id=521253412 is handled. Duration 328 ms by bot id=8686261962
+16:20:24 [INFO] aiogram.event - Update id=521253413 is handled. Duration 157 ms by bot id=8686261962
+16:20:30 [INFO] aiogram.event - Update id=521253414 is handled. Duration 219 ms by bot id=8686261962
+16:20:39 [INFO] aiogram.event - Update id=521253415 is handled. Duration 453 ms by bot id=8686261962
+16:20:50 [INFO] aiogram.event - Update id=521253416 is handled. Duration 78 ms by bot id=8686261962
+16:20:52 [WARNING] security - 🚫 PERMANENT BAN: user 6382333396 | reason: admin perm ban by 8525396766
+16:20:52 [INFO] aiogram.event - Update id=521253417 is handled. Duration 155 ms by bot id=8686261962
+16:21:09 [INFO] aiogram.event - Update id=521253418 is handled. Duration 188 ms by bot id=8686261962
+16:21:17 [INFO] aiogram.event - Update id=521253419 is handled. Duration 61 ms by bot id=8686261962
+16:21:20 [INFO] aiogram.event - Update id=521253420 is handled. Duration 78 ms by bot id=8686261962
+16:21:21 [INFO] aiogram.event - Update id=521253421 is handled. Duration 78 ms by bot id=8686261962
+16:21:21 [INFO] aiogram.event - Update id=521253422 is handled. Duration 94 ms by bot id=8686261962
+16:21:21 [INFO] aiogram.event - Update id=521253423 is handled. Duration 140 ms by bot id=8686261962
+16:21:21 [INFO] aiogram.event - Update id=521253424 is handled. Duration 78 ms by bot id=8686261962
+16:21:22 [INFO] aiogram.event - Update id=521253425 is handled. Duration 77 ms by bot id=8686261962
+16:21:22 [INFO] aiogram.event - Update id=521253426 is handled. Duration 62 ms by bot id=8686261962
+16:21:22 [INFO] aiogram.event - Update id=521253427 is handled. Duration 62 ms by bot id=8686261962
+16:21:22 [INFO] aiogram.event - Update id=521253428 is handled. Duration 62 ms by bot id=8686261962
+16:21:23 [INFO] aiogram.event - Update id=521253429 is handled. Duration 78 ms by bot id=8686261962
+16:21:23 [INFO] aiogram.event - Update id=521253430 is handled. Duration 78 ms by bot id=8686261962
+16:21:50 [INFO] aiogram.event - Update id=521253431 is handled. Duration 186 ms by bot id=8686261962
+16:21:51 [INFO] aiogram.event - Update id=521253432 is handled. Duration 94 ms by bot id=8686261962
+16:21:52 [INFO] aiogram.event - Update id=521253433 is handled. Duration 125 ms by bot id=8686261962
+16:21:53 [INFO] aiogram.event - Update id=521253434 is handled. Duration 94 ms by bot id=8686261962
+16:21:54 [INFO] aiogram.event - Update id=521253435 is handled. Duration 172 ms by bot id=8686261962
+16:21:55 [INFO] aiogram.event - Update id=521253436 is handled. Duration 78 ms by bot id=8686261962
+16:21:56 [INFO] aiogram.event - Update id=521253437 is handled. Duration 219 ms by bot id=8686261962
+16:21:56 [INFO] aiogram.event - Update id=521253438 is handled. Duration 171 ms by bot id=8686261962
+16:21:57 [INFO] aiogram.event - Update id=521253439 is handled. Duration 203 ms by bot id=8686261962
+16:21:57 [INFO] aiogram.event - Update id=521253440 is handled. Duration 155 ms by bot id=8686261962
+16:21:58 [INFO] aiogram.event - Update id=521253441 is handled. Duration 78 ms by bot id=8686261962
+16:21:58 [INFO] aiogram.event - Update id=521253442 is handled. Duration 79 ms by bot id=8686261962
+16:21:58 [INFO] aiogram.event - Update id=521253443 is handled. Duration 63 ms by bot id=8686261962
+16:21:59 [INFO] aiogram.event - Update id=521253444 is handled. Duration 78 ms by bot id=8686261962
+16:22:00 [INFO] aiogram.event - Update id=521253445 is handled. Duration 78 ms by bot id=8686261962
+16:22:01 [INFO] aiogram.event - Update id=521253446 is handled. Duration 78 ms by bot id=8686261962
+18:42:32 [INFO] aiogram.event - Update id=521253447 is handled. Duration 235 ms by bot id=8686261962
+18:42:33 [INFO] aiogram.event - Update id=521253448 is handled. Duration 139 ms by bot id=8686261962
+18:42:35 [INFO] aiogram.event - Update id=521253449 is handled. Duration 78 ms by bot id=8686261962
+18:42:37 [INFO] aiogram.event - Update id=521253450 is handled. Duration 62 ms by bot id=8686261962
+18:42:41 [INFO] aiogram.event - Update id=521253451 is handled. Duration 78 ms by bot id=8686261962
+18:42:44 [INFO] aiogram.event - Update id=521253452 is handled. Duration 78 ms by bot id=8686261962
+18:43:42 [INFO] aiogram.event - Update id=521253453 is handled. Duration 280 ms by bot id=8686261962
+18:43:43 [INFO] aiogram.event - Update id=521253454 is handled. Duration 61 ms by bot id=8686261962
+18:45:28 [INFO] aiogram.event - Update id=521253455 is handled. Duration 187 ms by bot id=8686261962
+18:45:28 [INFO] aiogram.event - Update id=521253456 is handled. Duration 61 ms by bot id=8686261962
+18:45:29 [INFO] aiogram.event - Update id=521253457 is handled. Duration 139 ms by bot id=8686261962
+18:45:29 [INFO] aiogram.event - Update id=521253458 is handled. Duration 79 ms by bot id=8686261962
+18:45:29 [INFO] aiogram.event - Update id=521253459 is handled. Duration 77 ms by bot id=8686261962
+18:45:29 [INFO] aiogram.event - Update id=521253460 is handled. Duration 62 ms by bot id=8686261962
+18:45:30 [INFO] aiogram.event - Update id=521253461 is handled. Duration 92 ms by bot id=8686261962
+18:45:30 [INFO] aiogram.event - Update id=521253462 is handled. Duration 94 ms by bot id=8686261962
+18:45:30 [INFO] aiogram.event - Update id=521253463 is handled. Duration 188 ms by bot id=8686261962
+18:45:30 [INFO] aiogram.event - Update id=521253464 is handled. Duration 186 ms by bot id=8686261962
+18:45:30 [INFO] aiogram.event - Update id=521253466 is handled. Duration 93 ms by bot id=8686261962
+18:45:30 [INFO] aiogram.event - Update id=521253465 is handled. Duration 218 ms by bot id=8686261962
+18:45:30 [INFO] aiogram.event - Update id=521253467 is handled. Duration 94 ms by bot id=8686261962
+18:45:32 [INFO] aiogram.event - Update id=521253468 is handled. Duration 108 ms by bot id=8686261962
+18:45:34 [INFO] aiogram.event - Update id=521253469 is handled. Duration 94 ms by bot id=8686261962
+18:45:34 [INFO] aiogram.event - Update id=521253470 is handled. Duration 94 ms by bot id=8686261962
+18:45:34 [INFO] aiogram.event - Update id=521253471 is handled. Duration 77 ms by bot id=8686261962
+18:45:34 [INFO] aiogram.event - Update id=521253472 is handled. Duration 78 ms by bot id=8686261962
+18:45:35 [INFO] aiogram.event - Update id=521253473 is handled. Duration 78 ms by bot id=8686261962
+18:45:35 [INFO] aiogram.event - Update id=521253474 is handled. Duration 94 ms by bot id=8686261962
+18:45:35 [INFO] aiogram.event - Update id=521253475 is handled. Duration 92 ms by bot id=8686261962
+18:45:35 [INFO] aiogram.event - Update id=521253476 is handled. Duration 78 ms by bot id=8686261962
+18:45:35 [INFO] aiogram.event - Update id=521253477 is handled. Duration 63 ms by bot id=8686261962
+18:45:35 [INFO] aiogram.event - Update id=521253478 is handled. Duration 109 ms by bot id=8686261962
+18:45:35 [INFO] aiogram.event - Update id=521253479 is handled. Duration 125 ms by bot id=8686261962
+18:45:35 [INFO] aiogram.event - Update id=521253480 is handled. Duration 109 ms by bot id=8686261962
+18:45:35 [INFO] aiogram.event - Update id=521253481 is handled. Duration 109 ms by bot id=8686261962
+18:45:36 [INFO] aiogram.event - Update id=521253482 is handled. Duration 93 ms by bot id=8686261962
+18:45:36 [INFO] aiogram.event - Update id=521253483 is handled. Duration 78 ms by bot id=8686261962
+18:45:36 [INFO] aiogram.event - Update id=521253484 is handled. Duration 77 ms by bot id=8686261962
+18:45:36 [INFO] aiogram.event - Update id=521253485 is handled. Duration 94 ms by bot id=8686261962
+18:45:36 [INFO] aiogram.event - Update id=521253486 is handled. Duration 94 ms by bot id=8686261962
+18:45:36 [INFO] aiogram.event - Update id=521253487 is handled. Duration 77 ms by bot id=8686261962
+18:45:37 [INFO] aiogram.event - Update id=521253488 is handled. Duration 125 ms by bot id=8686261962
+18:45:37 [INFO] aiogram.event - Update id=521253489 is handled. Duration 92 ms by bot id=8686261962
+18:45:37 [INFO] aiogram.event - Update id=521253490 is handled. Duration 94 ms by bot id=8686261962
+18:45:37 [INFO] aiogram.event - Update id=521253491 is handled. Duration 77 ms by bot id=8686261962
+18:45:37 [INFO] aiogram.event - Update id=521253492 is handled. Duration 63 ms by bot id=8686261962
+18:45:37 [INFO] aiogram.event - Update id=521253493 is handled. Duration 110 ms by bot id=8686261962
+18:45:37 [INFO] aiogram.event - Update id=521253494 is handled. Duration 94 ms by bot id=8686261962
+18:45:38 [INFO] aiogram.event - Update id=521253495 is handled. Duration 77 ms by bot id=8686261962
+18:45:38 [INFO] aiogram.event - Update id=521253496 is handled. Duration 125 ms by bot id=8686261962
+18:45:38 [INFO] aiogram.event - Update id=521253497 is handled. Duration 109 ms by bot id=8686261962
+18:45:38 [INFO] aiogram.event - Update id=521253498 is handled. Duration 94 ms by bot id=8686261962
+18:45:38 [INFO] aiogram.event - Update id=521253499 is handled. Duration 79 ms by bot id=8686261962
+18:45:38 [INFO] aiogram.event - Update id=521253500 is handled. Duration 93 ms by bot id=8686261962
+18:45:38 [INFO] aiogram.event - Update id=521253501 is handled. Duration 92 ms by bot id=8686261962
+18:45:38 [INFO] aiogram.event - Update id=521253502 is handled. Duration 125 ms by bot id=8686261962
+18:45:38 [INFO] aiogram.event - Update id=521253503 is handled. Duration 78 ms by bot id=8686261962
+18:45:38 [INFO] aiogram.event - Update id=521253504 is handled. Duration 77 ms by bot id=8686261962
+18:45:38 [INFO] aiogram.event - Update id=521253505 is handled. Duration 62 ms by bot id=8686261962
+18:45:38 [INFO] aiogram.event - Update id=521253506 is handled. Duration 78 ms by bot id=8686261962
+18:45:39 [INFO] aiogram.event - Update id=521253507 is handled. Duration 94 ms by bot id=8686261962
+18:45:39 [INFO] aiogram.event - Update id=521253508 is handled. Duration 92 ms by bot id=8686261962
+18:45:39 [INFO] aiogram.event - Update id=521253509 is handled. Duration 78 ms by bot id=8686261962
+18:45:39 [INFO] aiogram.event - Update id=521253510 is handled. Duration 77 ms by bot id=8686261962
+18:45:39 [INFO] aiogram.event - Update id=521253511 is handled. Duration 78 ms by bot id=8686261962
+18:45:39 [INFO] aiogram.event - Update id=521253512 is handled. Duration 93 ms by bot id=8686261962
+18:45:39 [INFO] aiogram.event - Update id=521253513 is handled. Duration 63 ms by bot id=8686261962
+18:45:39 [INFO] aiogram.event - Update id=521253514 is handled. Duration 77 ms by bot id=8686261962
+18:45:39 [INFO] aiogram.event - Update id=521253515 is handled. Duration 78 ms by bot id=8686261962
+18:45:39 [INFO] aiogram.event - Update id=521253516 is handled. Duration 78 ms by bot id=8686261962
+18:45:40 [INFO] aiogram.event - Update id=521253517 is handled. Duration 62 ms by bot id=8686261962
+18:45:40 [INFO] aiogram.event - Update id=521253518 is handled. Duration 78 ms by bot id=8686261962
+18:45:40 [INFO] aiogram.event - Update id=521253519 is handled. Duration 77 ms by bot id=8686261962
+18:45:40 [INFO] aiogram.event - Update id=521253520 is handled. Duration 77 ms by bot id=8686261962
+18:45:40 [INFO] aiogram.event - Update id=521253521 is handled. Duration 78 ms by bot id=8686261962
+18:45:40 [INFO] aiogram.event - Update id=521253522 is handled. Duration 77 ms by bot id=8686261962
+18:45:40 [INFO] aiogram.event - Update id=521253523 is handled. Duration 78 ms by bot id=8686261962
+18:45:40 [INFO] aiogram.event - Update id=521253524 is handled. Duration 77 ms by bot id=8686261962
+18:45:40 [INFO] aiogram.event - Update id=521253525 is handled. Duration 108 ms by bot id=8686261962
+18:45:40 [INFO] aiogram.event - Update id=521253526 is handled. Duration 140 ms by bot id=8686261962
+18:45:40 [INFO] aiogram.event - Update id=521253527 is handled. Duration 125 ms by bot id=8686261962
+18:45:41 [INFO] aiogram.event - Update id=521253528 is handled. Duration 109 ms by bot id=8686261962
+18:45:41 [INFO] aiogram.event - Update id=521253529 is handled. Duration 110 ms by bot id=8686261962
+18:45:41 [INFO] aiogram.event - Update id=521253530 is handled. Duration 78 ms by bot id=8686261962
+18:45:41 [INFO] aiogram.event - Update id=521253531 is handled. Duration 109 ms by bot id=8686261962
+18:45:41 [INFO] aiogram.event - Update id=521253532 is handled. Duration 125 ms by bot id=8686261962
+18:45:41 [INFO] aiogram.event - Update id=521253533 is handled. Duration 109 ms by bot id=8686261962
+18:45:41 [INFO] aiogram.event - Update id=521253534 is handled. Duration 139 ms by bot id=8686261962
+18:45:41 [INFO] aiogram.event - Update id=521253535 is handled. Duration 125 ms by bot id=8686261962
+18:45:41 [INFO] aiogram.event - Update id=521253536 is handled. Duration 312 ms by bot id=8686261962
+18:45:42 [INFO] aiogram.event - Update id=521253537 is handled. Duration 389 ms by bot id=8686261962
+18:45:42 [INFO] aiogram.event - Update id=521253538 is handled. Duration 375 ms by bot id=8686261962
+18:45:42 [INFO] aiogram.event - Update id=521253540 is handled. Duration 359 ms by bot id=8686261962
+18:45:42 [INFO] aiogram.event - Update id=521253539 is handled. Duration 469 ms by bot id=8686261962
+18:45:42 [INFO] aiogram.event - Update id=521253541 is handled. Duration 297 ms by bot id=8686261962
+18:45:42 [INFO] aiogram.event - Update id=521253542 is handled. Duration 281 ms by bot id=8686261962
+18:45:42 [INFO] aiogram.event - Update id=521253543 is handled. Duration 421 ms by bot id=8686261962
+18:45:42 [INFO] aiogram.event - Update id=521253544 is handled. Duration 329 ms by bot id=8686261962
+18:45:42 [INFO] aiogram.event - Update id=521253545 is handled. Duration 297 ms by bot id=8686261962
+18:45:42 [INFO] aiogram.event - Update id=521253546 is handled. Duration 282 ms by bot id=8686261962
+18:45:43 [INFO] aiogram.event - Update id=521253547 is handled. Duration 233 ms by bot id=8686261962
+18:45:43 [INFO] aiogram.event - Update id=521253548 is handled. Duration 187 ms by bot id=8686261962
+18:45:55 [INFO] aiogram.event - Update id=521253549 is handled. Duration 125 ms by bot id=8686261962
+18:45:59 [INFO] aiogram.event - Update id=521253550 is handled. Duration 62 ms by bot id=8686261962
+18:46:00 [INFO] aiogram.event - Update id=521253551 is handled. Duration 219 ms by bot id=8686261962
+18:46:01 [INFO] aiogram.event - Update id=521253552 is handled. Duration 92 ms by bot id=8686261962
+18:46:05 [INFO] aiogram.event - Update id=521253553 is handled. Duration 139 ms by bot id=8686261962
+18:46:09 [INFO] aiogram.event - Update id=521253554 is handled. Duration 140 ms by bot id=8686261962
+18:46:50 [INFO] aiogram.event - Update id=521253555 is handled. Duration 186 ms by bot id=8686261962
+18:46:52 [INFO] aiogram.event - Update id=521253556 is handled. Duration 187 ms by bot id=8686261962
+18:46:55 [INFO] aiogram.event - Update id=521253557 is handled. Duration 172 ms by bot id=8686261962
+18:46:58 [INFO] aiogram.event - Update id=521253558 is handled. Duration 437 ms by bot id=8686261962
+18:47:01 [INFO] aiogram.event - Update id=521253559 is handled. Duration 312 ms by bot id=8686261962
+18:47:06 [INFO] aiogram.event - Update id=521253560 is handled. Duration 234 ms by bot id=8686261962
+18:47:14 [INFO] aiogram.event - Update id=521253561 is handled. Duration 219 ms by bot id=8686261962
+18:47:51 [INFO] aiogram.event - Update id=521253562 is handled. Duration 327 ms by bot id=8686261962
+18:47:57 [INFO] aiogram.event - Update id=521253563 is handled. Duration 343 ms by bot id=8686261962
+18:48:03 [INFO] aiogram.event - Update id=521253564 is handled. Duration 203 ms by bot id=8686261962
+18:48:05 [INFO] aiogram.event - Update id=521253565 is handled. Duration 47 ms by bot id=8686261962
+18:48:07 [INFO] aiogram.event - Update id=521253566 is not handled. Duration 0 ms by bot id=8686261962
+18:48:09 [INFO] aiogram.event - Update id=521253567 is handled. Duration 62 ms by bot id=8686261962
+18:48:10 [INFO] aiogram.event - Update id=521253568 is handled. Duration 62 ms by bot id=8686261962
+18:48:11 [INFO] aiogram.event - Update id=521253569 is handled. Duration 375 ms by bot id=8686261962
+18:48:12 [INFO] aiogram.event - Update id=521253570 is handled. Duration 125 ms by bot id=8686261962
+18:48:13 [INFO] aiogram.event - Update id=521253571 is handled. Duration 171 ms by bot id=8686261962
+18:48:16 [INFO] aiogram.event - Update id=521253572 is handled. Duration 250 ms by bot id=8686261962
+18:48:34 [INFO] aiogram.event - Update id=521253573 is handled. Duration 344 ms by bot id=8686261962
+18:51:35 [INFO] aiogram.event - Update id=521253574 is handled. Duration 186 ms by bot id=8686261962
+18:51:36 [INFO] aiogram.event - Update id=521253575 is handled. Duration 78 ms by bot id=8686261962
+18:51:37 [INFO] aiogram.event - Update id=521253576 is handled. Duration 125 ms by bot id=8686261962
+18:51:39 [INFO] aiogram.event - Update id=521253577 is handled. Duration 671 ms by bot id=8686261962
+18:52:08 [INFO] aiogram.event - Update id=521253578 is handled. Duration 234 ms by bot id=8686261962
+18:52:16 [INFO] aiogram.event - Update id=521253579 is handled. Duration 125 ms by bot id=8686261962
+18:52:45 [INFO] aiogram.event - Update id=521253580 is handled. Duration 436 ms by bot id=8686261962
+18:53:13 [INFO] aiogram.event - Update id=521253581 is handled. Duration 359 ms by bot id=8686261962
+18:53:17 [INFO] aiogram.event - Update id=521253582 is handled. Duration 405 ms by bot id=8686261962
+18:53:27 [INFO] aiogram.event - Update id=521253583 is handled. Duration 62 ms by bot id=8686261962
+18:53:28 [WARNING] security - ⏱ TEMP BAN: user 8454009530 for 3600s | reason: admin ban by 8688855676
+18:53:28 [INFO] aiogram.event - Update id=521253584 is handled. Duration 141 ms by bot id=8686261962
+18:53:38 [INFO] aiogram.event - Update id=521253585 is handled. Duration 139 ms by bot id=8686261962
+02:03:46 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+02:03:46 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+02:03:47 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Отказано в доступе]
+02:03:47 [WARNING] aiogram.dispatcher - Sleep for 1.336870 seconds and try again... (tryings = 1, bot id = 8686261962)
+02:03:48 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Отказано в доступе]
+02:03:48 [WARNING] aiogram.dispatcher - Sleep for 1.723173 seconds and try again... (tryings = 2, bot id = 8686261962)
+02:03:50 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Отказано в доступе]
+02:03:50 [WARNING] aiogram.dispatcher - Sleep for 2.275531 seconds and try again... (tryings = 3, bot id = 8686261962)
+02:04:02 [INFO] aiogram.dispatcher - Connection established (tryings = 4, bot id = 8686261962)
+11:43:56 [INFO] __main__ - LolzLoader Support Bot started
+11:43:56 [INFO] __main__ - Admins: 2 | Security: active
+11:43:56 [INFO] aiogram.dispatcher - Start polling
+11:43:57 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+11:43:57 [INFO] aiogram.event - Update id=521253587 is handled. Duration 281 ms by bot id=8686261962
+11:43:57 [INFO] aiogram.event - Update id=521253589 is handled. Duration 375 ms by bot id=8686261962
+11:43:57 [INFO] aiogram.event - Update id=521253586 is handled. Duration 437 ms by bot id=8686261962
+11:43:57 [INFO] aiogram.event - Update id=521253588 is handled. Duration 391 ms by bot id=8686261962
+11:44:48 [INFO] aiogram.event - Update id=521253590 is handled. Duration 422 ms by bot id=8686261962
+11:44:51 [INFO] aiogram.event - Update id=521253591 is handled. Duration 625 ms by bot id=8686261962
+11:44:52 [INFO] aiogram.event - Update id=521253592 is handled. Duration 469 ms by bot id=8686261962
+15:21:10 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+15:21:10 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+15:21:21 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+16:23:01 [INFO] aiogram.event - Update id=521253593 is handled. Duration 172 ms by bot id=8686261962
+16:23:04 [INFO] aiogram.event - Update id=521253594 is handled. Duration 77 ms by bot id=8686261962
+20:44:41 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+20:44:41 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+20:44:52 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+21:04:22 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+21:04:22 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+21:04:33 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+22:29:19 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+22:29:19 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+22:29:30 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+00:05:39 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+00:05:39 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+00:05:50 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+00:05:50 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+00:05:50 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+00:06:01 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+01:52:44 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+01:52:44 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+01:52:56 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+01:53:04 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+01:53:04 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+01:53:15 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+10:42:33 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+10:42:33 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+10:42:44 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+11:30:12 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+11:30:13 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+11:30:24 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+14:56:39 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+14:56:39 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+14:56:40 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Отказано в доступе]
+14:56:40 [WARNING] aiogram.dispatcher - Sleep for 1.131607 seconds and try again... (tryings = 1, bot id = 8686261962)
+14:56:41 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Отказано в доступе]
+14:56:41 [WARNING] aiogram.dispatcher - Sleep for 1.515921 seconds and try again... (tryings = 2, bot id = 8686261962)
+14:56:42 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Отказано в доступе]
+14:56:42 [WARNING] aiogram.dispatcher - Sleep for 1.941070 seconds and try again... (tryings = 3, bot id = 8686261962)
+14:56:55 [INFO] aiogram.dispatcher - Connection established (tryings = 4, bot id = 8686261962)
+17:31:48 [INFO] aiogram.event - Update id=521253595 is handled. Duration 421 ms by bot id=8686261962
+17:31:52 [INFO] aiogram.event - Update id=521253596 is handled. Duration 344 ms by bot id=8686261962
+17:31:54 [INFO] aiogram.event - Update id=521253597 is handled. Duration 609 ms by bot id=8686261962
+17:32:14 [INFO] aiogram.event - Update id=521253598 is handled. Duration 516 ms by bot id=8686261962
+17:32:19 [INFO] aiogram.event - Update id=521253599 is handled. Duration 219 ms by bot id=8686261962
+17:32:28 [INFO] aiogram.event - Update id=521253600 is handled. Duration 266 ms by bot id=8686261962
+17:32:57 [INFO] aiogram.event - Update id=521253601 is handled. Duration 483 ms by bot id=8686261962
+17:33:00 [INFO] aiogram.event - Update id=521253602 is handled. Duration 141 ms by bot id=8686261962
+17:33:20 [INFO] aiogram.event - Update id=521253603 is handled. Duration 672 ms by bot id=8686261962
+17:33:43 [INFO] aiogram.event - Update id=521253604 is handled. Duration 500 ms by bot id=8686261962
+17:34:37 [INFO] aiogram.event - Update id=521253605 is handled. Duration 562 ms by bot id=8686261962
+17:34:44 [INFO] aiogram.event - Update id=521253606 is handled. Duration 328 ms by bot id=8686261962
+17:34:46 [INFO] aiogram.event - Update id=521253607 is handled. Duration 202 ms by bot id=8686261962
+17:35:41 [INFO] aiogram.event - Update id=521253608 is handled. Duration 390 ms by bot id=8686261962
+17:36:29 [INFO] aiogram.event - Update id=521253609 is handled. Duration 421 ms by bot id=8686261962
+17:36:37 [INFO] aiogram.event - Update id=521253610 is handled. Duration 140 ms by bot id=8686261962
+17:36:51 [INFO] aiogram.event - Update id=521253611 is handled. Duration 358 ms by bot id=8686261962
+17:37:04 [INFO] aiogram.event - Update id=521253612 is handled. Duration 344 ms by bot id=8686261962
+17:38:16 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+17:38:16 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+17:38:27 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+17:47:08 [INFO] aiogram.event - Update id=521253613 is handled. Duration 375 ms by bot id=8686261962
+17:47:16 [INFO] aiogram.event - Update id=521253614 is handled. Duration 281 ms by bot id=8686261962
+17:47:22 [INFO] aiogram.event - Update id=521253615 is handled. Duration 141 ms by bot id=8686261962
+17:47:25 [INFO] aiogram.event - Update id=521253616 is handled. Duration 141 ms by bot id=8686261962
+17:47:29 [INFO] aiogram.event - Update id=521253617 is handled. Duration 218 ms by bot id=8686261962
+17:47:41 [INFO] aiogram.event - Update id=521253618 is handled. Duration 655 ms by bot id=8686261962
+17:48:08 [INFO] aiogram.event - Update id=521253619 is handled. Duration 422 ms by bot id=8686261962
+17:48:13 [INFO] aiogram.event - Update id=521253620 is handled. Duration 157 ms by bot id=8686261962
+17:48:26 [INFO] aiogram.event - Update id=521253621 is handled. Duration 282 ms by bot id=8686261962
+17:48:37 [INFO] aiogram.event - Update id=521253622 is handled. Duration 219 ms by bot id=8686261962
+17:52:18 [INFO] aiogram.event - Update id=521253623 is handled. Duration 391 ms by bot id=8686261962
+17:52:42 [INFO] aiogram.event - Update id=521253624 is handled. Duration 296 ms by bot id=8686261962
+17:55:21 [INFO] aiogram.event - Update id=521253625 is handled. Duration 516 ms by bot id=8686261962
+17:55:26 [INFO] aiogram.event - Update id=521253626 is handled. Duration 156 ms by bot id=8686261962
+17:55:34 [INFO] aiogram.event - Update id=521253627 is handled. Duration 265 ms by bot id=8686261962
+17:55:40 [INFO] aiogram.event - Update id=521253628 is handled. Duration 483 ms by bot id=8686261962
+18:05:07 [INFO] aiogram.event - Update id=521253629 is handled. Duration 327 ms by bot id=8686261962
+18:07:27 [INFO] aiogram.event - Update id=521253630 is handled. Duration 390 ms by bot id=8686261962
+18:07:35 [INFO] aiogram.event - Update id=521253631 is handled. Duration 155 ms by bot id=8686261962
+18:07:46 [INFO] aiogram.event - Update id=521253632 is handled. Duration 233 ms by bot id=8686261962
+18:08:23 [INFO] aiogram.event - Update id=521253633 is handled. Duration 359 ms by bot id=8686261962
+18:08:28 [INFO] aiogram.event - Update id=521253634 is handled. Duration 108 ms by bot id=8686261962
+18:08:40 [INFO] aiogram.event - Update id=521253635 is handled. Duration 233 ms by bot id=8686261962
+18:08:50 [INFO] aiogram.event - Update id=521253636 is handled. Duration 233 ms by bot id=8686261962
+18:08:54 [INFO] aiogram.event - Update id=521253637 is handled. Duration 219 ms by bot id=8686261962
+18:59:55 [INFO] aiogram.event - Update id=521253638 is handled. Duration 532 ms by bot id=8686261962
+19:00:00 [INFO] aiogram.event - Update id=521253639 is handled. Duration 281 ms by bot id=8686261962
+19:00:07 [INFO] aiogram.event - Update id=521253640 is handled. Duration 203 ms by bot id=8686261962
+19:00:16 [INFO] aiogram.event - Update id=521253641 is handled. Duration 437 ms by bot id=8686261962
+20:52:20 [INFO] aiogram.event - Update id=521253642 is handled. Duration 609 ms by bot id=8686261962
+21:00:28 [INFO] aiogram.event - Update id=521253643 is handled. Duration 405 ms by bot id=8686261962
+21:38:43 [INFO] aiogram.event - Update id=521253644 is handled. Duration 281 ms by bot id=8686261962
+21:38:48 [INFO] aiogram.event - Update id=521253645 is handled. Duration 328 ms by bot id=8686261962
+21:39:22 [INFO] aiogram.event - Update id=521253646 is handled. Duration 891 ms by bot id=8686261962
+22:53:47 [INFO] aiogram.event - Update id=521253647 is handled. Duration 233 ms by bot id=8686261962
+22:53:51 [INFO] aiogram.event - Update id=521253648 is handled. Duration 187 ms by bot id=8686261962
+01:12:54 [INFO] aiogram.event - Update id=521253649 is handled. Duration 187 ms by bot id=8686261962
+01:12:57 [INFO] aiogram.event - Update id=521253650 is handled. Duration 172 ms by bot id=8686261962
+01:12:58 [INFO] aiogram.event - Update id=521253651 is handled. Duration 375 ms by bot id=8686261962
+01:13:02 [INFO] aiogram.event - Update id=521253652 is handled. Duration 328 ms by bot id=8686261962
+01:13:04 [INFO] aiogram.event - Update id=521253653 is handled. Duration 140 ms by bot id=8686261962
+01:13:07 [INFO] aiogram.event - Update id=521253654 is handled. Duration 141 ms by bot id=8686261962
+01:13:11 [INFO] aiogram.event - Update id=521253655 is handled. Duration 234 ms by bot id=8686261962
+01:13:15 [INFO] aiogram.event - Update id=521253656 is handled. Duration 280 ms by bot id=8686261962
+01:13:17 [INFO] aiogram.event - Update id=521253657 is handled. Duration 155 ms by bot id=8686261962
+01:13:28 [INFO] aiogram.event - Update id=521253658 is handled. Duration 233 ms by bot id=8686261962
+01:13:34 [INFO] aiogram.event - Update id=521253659 is handled. Duration 125 ms by bot id=8686261962
+01:13:35 [INFO] aiogram.event - Update id=521253660 is handled. Duration 219 ms by bot id=8686261962
+01:13:36 [INFO] aiogram.event - Update id=521253661 is handled. Duration 171 ms by bot id=8686261962
+01:13:38 [INFO] aiogram.event - Update id=521253662 is handled. Duration 78 ms by bot id=8686261962
+01:13:39 [INFO] aiogram.event - Update id=521253663 is handled. Duration 125 ms by bot id=8686261962
+01:13:40 [INFO] aiogram.event - Update id=521253664 is handled. Duration 390 ms by bot id=8686261962
+01:13:42 [INFO] aiogram.event - Update id=521253665 is handled. Duration 235 ms by bot id=8686261962
+01:13:44 [INFO] aiogram.event - Update id=521253667 is handled. Duration 141 ms by bot id=8686261962
+01:13:44 [INFO] aiogram.event - Update id=521253666 is handled. Duration 218 ms by bot id=8686261962
+01:13:46 [INFO] aiogram.event - Update id=521253668 is not handled. Duration 0 ms by bot id=8686261962
+01:16:37 [INFO] aiogram.event - Update id=521253669 is handled. Duration 296 ms by bot id=8686261962
+01:16:38 [INFO] aiogram.event - Update id=521253670 is not handled. Duration 0 ms by bot id=8686261962
+01:16:40 [INFO] aiogram.event - Update id=521253671 is handled. Duration 141 ms by bot id=8686261962
+01:16:42 [INFO] aiogram.event - Update id=521253672 is handled. Duration 155 ms by bot id=8686261962
+01:18:03 [INFO] aiogram.event - Update id=521253673 is not handled. Duration 0 ms by bot id=8686261962
+04:51:44 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+04:51:44 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+04:51:55 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+14:08:49 [INFO] __main__ - LolzLoader Support Bot started
+14:08:49 [INFO] __main__ - Admins: 2 | Security: active
+14:08:49 [INFO] aiogram.dispatcher - Start polling
+14:08:49 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+18:20:56 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+18:20:56 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+18:20:57 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Отказано в доступе]
+18:20:57 [WARNING] aiogram.dispatcher - Sleep for 1.332367 seconds and try again... (tryings = 1, bot id = 8686261962)
+18:20:58 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Отказано в доступе]
+18:20:58 [WARNING] aiogram.dispatcher - Sleep for 1.821123 seconds and try again... (tryings = 2, bot id = 8686261962)
+18:21:00 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Отказано в доступе]
+18:21:00 [WARNING] aiogram.dispatcher - Sleep for 2.319878 seconds and try again... (tryings = 3, bot id = 8686261962)
+18:21:03 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Отказано в доступе]
+18:21:03 [WARNING] aiogram.dispatcher - Sleep for 3.019435 seconds and try again... (tryings = 4, bot id = 8686261962)
+18:21:16 [INFO] aiogram.dispatcher - Connection established (tryings = 5, bot id = 8686261962)
+18:30:56 [INFO] aiogram.event - Update id=521253674 is handled. Duration 813 ms by bot id=8686261962
+18:30:58 [INFO] aiogram.event - Update id=521253675 is handled. Duration 125 ms by bot id=8686261962
+18:31:02 [INFO] aiogram.event - Update id=521253676 is handled. Duration 422 ms by bot id=8686261962
+18:31:08 [INFO] aiogram.event - Update id=521253677 is handled. Duration 733 ms by bot id=8686261962
+18:31:18 [INFO] aiogram.event - Update id=521253678 is handled. Duration 438 ms by bot id=8686261962
+18:31:48 [INFO] aiogram.event - Update id=521253679 is handled. Duration 452 ms by bot id=8686261962
+18:31:54 [INFO] aiogram.event - Update id=521253680 is handled. Duration 625 ms by bot id=8686261962
+18:31:57 [INFO] aiogram.event - Update id=521253681 is handled. Duration 140 ms by bot id=8686261962
+18:32:15 [INFO] aiogram.event - Update id=521253682 is handled. Duration 422 ms by bot id=8686261962
+18:36:23 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+18:36:23 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+18:36:35 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+18:37:57 [INFO] aiogram.event - Update id=521253683 is handled. Duration 405 ms by bot id=8686261962
+18:38:12 [INFO] aiogram.event - Update id=521253684 is handled. Duration 141 ms by bot id=8686261962
+18:38:17 [INFO] aiogram.event - Update id=521253685 is handled. Duration 250 ms by bot id=8686261962
+18:38:33 [INFO] aiogram.event - Update id=521253686 is handled. Duration 438 ms by bot id=8686261962
+18:51:56 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+18:51:56 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+18:52:08 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+19:59:27 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+19:59:27 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+19:59:38 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+20:00:28 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+20:00:28 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+20:00:40 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+20:03:26 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+20:03:26 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+20:03:37 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+20:03:37 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+20:03:37 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+20:03:49 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+20:06:46 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+20:06:46 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+20:06:57 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+20:23:52 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+20:23:52 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+20:23:53 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+20:23:53 [WARNING] aiogram.dispatcher - Sleep for 1.344703 seconds and try again... (tryings = 1, bot id = 8686261962)
+20:23:55 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+20:23:55 [WARNING] aiogram.dispatcher - Sleep for 1.868566 seconds and try again... (tryings = 2, bot id = 8686261962)
+20:24:07 [INFO] aiogram.dispatcher - Connection established (tryings = 3, bot id = 8686261962)
+20:42:56 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+20:42:56 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+20:43:08 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+20:27:40 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+20:27:40 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+20:27:52 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+21:24:40 [INFO] aiogram.event - Update id=521253687 is handled. Duration 327 ms by bot id=8686261962
+21:24:42 [INFO] aiogram.event - Update id=521253688 is handled. Duration 187 ms by bot id=8686261962
+23:46:42 [INFO] aiogram.event - Update id=521253689 is handled. Duration 343 ms by bot id=8686261962
+00:10:22 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+00:10:22 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+00:10:33 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+00:29:25 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+00:29:25 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+00:29:37 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+13:41:29 [INFO] __main__ - LolzLoader Support Bot started
+13:41:29 [INFO] __main__ - Admins: 2 | Security: active
+13:41:29 [INFO] aiogram.dispatcher - Start polling
+13:41:29 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+15:33:52 [INFO] aiogram.event - Update id=521253690 is not handled. Duration 0 ms by bot id=8686261962
+15:40:18 [INFO] aiogram.event - Update id=521253691 is not handled. Duration 16 ms by bot id=8686261962
+15:40:23 [INFO] aiogram.event - Update id=521253692 is not handled. Duration 16 ms by bot id=8686261962
+15:40:23 [INFO] aiogram.event - Update id=521253693 is not handled. Duration 0 ms by bot id=8686261962
+15:40:24 [INFO] aiogram.event - Update id=521253694 is not handled. Duration 15 ms by bot id=8686261962
+15:40:24 [INFO] aiogram.event - Update id=521253695 is not handled. Duration 0 ms by bot id=8686261962
+15:42:28 [INFO] aiogram.event - Update id=521253696 is handled. Duration 265 ms by bot id=8686261962
+15:42:31 [INFO] aiogram.event - Update id=521253697 is handled. Duration 155 ms by bot id=8686261962
+15:42:46 [INFO] aiogram.event - Update id=521253698 is handled. Duration 375 ms by bot id=8686261962
+15:44:38 [INFO] aiogram.event - Update id=521253699 is handled. Duration 266 ms by bot id=8686261962
+15:44:40 [INFO] aiogram.event - Update id=521253700 is handled. Duration 313 ms by bot id=8686261962
+15:46:02 [INFO] aiogram.event - Update id=521253701 is handled. Duration 327 ms by bot id=8686261962
+15:48:40 [INFO] aiogram.event - Update id=521253702 is handled. Duration 234 ms by bot id=8686261962
+15:50:14 [INFO] aiogram.event - Update id=521253703 is handled. Duration 311 ms by bot id=8686261962
+15:52:14 [INFO] aiogram.event - Update id=521253704 is handled. Duration 375 ms by bot id=8686261962
+15:52:20 [INFO] aiogram.event - Update id=521253705 is handled. Duration 125 ms by bot id=8686261962
+15:52:29 [INFO] aiogram.event - Update id=521253706 is handled. Duration 170 ms by bot id=8686261962
+15:54:55 [INFO] aiogram.event - Update id=521253707 is handled. Duration 311 ms by bot id=8686261962
+15:55:00 [INFO] aiogram.event - Update id=521253708 is handled. Duration 108 ms by bot id=8686261962
+15:55:01 [INFO] aiogram.event - Update id=521253709 is handled. Duration 250 ms by bot id=8686261962
+15:57:05 [INFO] aiogram.event - Update id=521253710 is handled. Duration 406 ms by bot id=8686261962
+15:57:10 [INFO] aiogram.event - Update id=521253711 is handled. Duration 157 ms by bot id=8686261962
+15:57:23 [INFO] aiogram.event - Update id=521253712 is handled. Duration 188 ms by bot id=8686261962
+15:57:31 [INFO] aiogram.event - Update id=521253713 is handled. Duration 266 ms by bot id=8686261962
+16:00:29 [INFO] aiogram.event - Update id=521253714 is handled. Duration 343 ms by bot id=8686261962
+16:01:22 [INFO] aiogram.event - Update id=521253715 is handled. Duration 188 ms by bot id=8686261962
+16:01:27 [INFO] aiogram.event - Update id=521253716 is handled. Duration 172 ms by bot id=8686261962
+16:01:40 [INFO] aiogram.event - Update id=521253717 is handled. Duration 577 ms by bot id=8686261962
+16:02:14 [INFO] aiogram.event - Update id=521253718 is handled. Duration 467 ms by bot id=8686261962
+16:02:19 [INFO] aiogram.event - Update id=521253719 is handled. Duration 172 ms by bot id=8686261962
+16:06:20 [INFO] aiogram.event - Update id=521253720 is handled. Duration 358 ms by bot id=8686261962
+16:06:25 [INFO] aiogram.event - Update id=521253721 is handled. Duration 172 ms by bot id=8686261962
+16:06:27 [INFO] aiogram.event - Update id=521253722 is handled. Duration 172 ms by bot id=8686261962
+16:06:55 [INFO] aiogram.event - Update id=521253723 is handled. Duration 233 ms by bot id=8686261962
+16:07:01 [INFO] aiogram.event - Update id=521253724 is handled. Duration 172 ms by bot id=8686261962
+16:07:08 [INFO] aiogram.event - Update id=521253725 is handled. Duration 344 ms by bot id=8686261962
+16:07:13 [INFO] aiogram.event - Update id=521253726 is handled. Duration 141 ms by bot id=8686261962
+16:07:39 [INFO] aiogram.event - Update id=521253727 is handled. Duration 312 ms by bot id=8686261962
+16:08:44 [INFO] aiogram.event - Update id=521253728 is handled. Duration 342 ms by bot id=8686261962
+16:08:47 [INFO] aiogram.event - Update id=521253729 is handled. Duration 266 ms by bot id=8686261962
+16:11:26 [INFO] aiogram.event - Update id=521253730 is handled. Duration 500 ms by bot id=8686261962
+16:11:30 [INFO] aiogram.event - Update id=521253731 is handled. Duration 436 ms by bot id=8686261962
+16:11:31 [INFO] aiogram.event - Update id=521253732 is handled. Duration 157 ms by bot id=8686261962
+16:11:50 [INFO] aiogram.event - Update id=521253733 is handled. Duration 282 ms by bot id=8686261962
+16:12:37 [INFO] aiogram.event - Update id=521253734 is handled. Duration 375 ms by bot id=8686261962
+16:12:48 [INFO] aiogram.event - Update id=521253735 is handled. Duration 233 ms by bot id=8686261962
+16:12:53 [INFO] aiogram.event - Update id=521253736 is handled. Duration 250 ms by bot id=8686261962
+16:12:59 [INFO] aiogram.event - Update id=521253737 is handled. Duration 188 ms by bot id=8686261962
+16:13:06 [INFO] aiogram.event - Update id=521253738 is handled. Duration 250 ms by bot id=8686261962
+16:14:07 [INFO] aiogram.event - Update id=521253739 is handled. Duration 405 ms by bot id=8686261962
+16:17:52 [INFO] aiogram.event - Update id=521253740 is handled. Duration 390 ms by bot id=8686261962
+16:17:56 [INFO] aiogram.event - Update id=521253741 is handled. Duration 155 ms by bot id=8686261962
+16:18:01 [INFO] aiogram.event - Update id=521253742 is handled. Duration 250 ms by bot id=8686261962
+16:18:08 [INFO] aiogram.event - Update id=521253743 is handled. Duration 250 ms by bot id=8686261962
+16:35:30 [INFO] aiogram.event - Update id=521253744 is handled. Duration 375 ms by bot id=8686261962
+16:35:39 [INFO] aiogram.event - Update id=521253745 is handled. Duration 156 ms by bot id=8686261962
+16:36:06 [INFO] aiogram.event - Update id=521253746 is handled. Duration 297 ms by bot id=8686261962
+16:43:12 [INFO] aiogram.event - Update id=521253747 is handled. Duration 421 ms by bot id=8686261962
+16:43:20 [INFO] aiogram.event - Update id=521253748 is handled. Duration 172 ms by bot id=8686261962
+16:43:26 [INFO] aiogram.event - Update id=521253749 is handled. Duration 202 ms by bot id=8686261962
+16:46:08 [INFO] aiogram.event - Update id=521253750 is handled. Duration 891 ms by bot id=8686261962
+16:46:18 [INFO] aiogram.event - Update id=521253751 is handled. Duration 266 ms by bot id=8686261962
+16:46:27 [INFO] aiogram.event - Update id=521253752 is handled. Duration 311 ms by bot id=8686261962
+16:46:29 [INFO] aiogram.event - Update id=521253753 is handled. Duration 280 ms by bot id=8686261962
+17:40:53 [INFO] aiogram.event - Update id=521253754 is handled. Duration 688 ms by bot id=8686261962
+17:40:57 [INFO] aiogram.event - Update id=521253755 is handled. Duration 390 ms by bot id=8686261962
+17:41:17 [INFO] aiogram.event - Update id=521253756 is handled. Duration 235 ms by bot id=8686261962
+17:41:22 [INFO] aiogram.event - Update id=521253757 is handled. Duration 188 ms by bot id=8686261962
+17:42:09 [INFO] aiogram.event - Update id=521253758 is handled. Duration 313 ms by bot id=8686261962
+17:42:16 [INFO] aiogram.event - Update id=521253759 is handled. Duration 108 ms by bot id=8686261962
+17:42:19 [INFO] aiogram.event - Update id=521253760 is handled. Duration 186 ms by bot id=8686261962
+17:42:41 [INFO] aiogram.event - Update id=521253761 is handled. Duration 639 ms by bot id=8686261962
+17:42:52 [INFO] aiogram.event - Update id=521253762 is handled. Duration 186 ms by bot id=8686261962
+17:43:30 [INFO] aiogram.event - Update id=521253763 is handled. Duration 422 ms by bot id=8686261962
+17:47:30 [INFO] aiogram.event - Update id=521253764 is handled. Duration 250 ms by bot id=8686261962
+17:47:35 [INFO] aiogram.event - Update id=521253765 is handled. Duration 187 ms by bot id=8686261962
+17:48:00 [INFO] aiogram.event - Update id=521253766 is handled. Duration 358 ms by bot id=8686261962
+17:48:15 [INFO] aiogram.event - Update id=521253767 is handled. Duration 297 ms by bot id=8686261962
+17:48:23 [INFO] aiogram.event - Update id=521253768 is handled. Duration 156 ms by bot id=8686261962
+17:48:30 [INFO] aiogram.event - Update id=521253769 is handled. Duration 172 ms by bot id=8686261962
+17:48:50 [INFO] aiogram.event - Update id=521253770 is handled. Duration 390 ms by bot id=8686261962
+17:48:58 [INFO] aiogram.event - Update id=521253771 is handled. Duration 327 ms by bot id=8686261962
+17:49:04 [INFO] aiogram.event - Update id=521253772 is handled. Duration 234 ms by bot id=8686261962
+17:49:06 [INFO] aiogram.event - Update id=521253773 is handled. Duration 202 ms by bot id=8686261962
+17:49:15 [INFO] aiogram.event - Update id=521253774 is handled. Duration 186 ms by bot id=8686261962
+17:50:47 [INFO] aiogram.event - Update id=521253775 is handled. Duration 422 ms by bot id=8686261962
+17:50:57 [INFO] aiogram.event - Update id=521253776 is handled. Duration 282 ms by bot id=8686261962
+17:51:00 [INFO] aiogram.event - Update id=521253777 is handled. Duration 156 ms by bot id=8686261962
+18:27:28 [INFO] aiogram.event - Update id=521253778 is handled. Duration 436 ms by bot id=8686261962
+18:27:51 [INFO] aiogram.event - Update id=521253779 is handled. Duration 233 ms by bot id=8686261962
+18:27:53 [INFO] aiogram.event - Update id=521253780 is handled. Duration 172 ms by bot id=8686261962
+18:33:48 [INFO] aiogram.event - Update id=521253781 is handled. Duration 297 ms by bot id=8686261962
+18:33:50 [INFO] aiogram.event - Update id=521253782 is handled. Duration 125 ms by bot id=8686261962
+18:33:53 [INFO] aiogram.event - Update id=521253783 is handled. Duration 172 ms by bot id=8686261962
+18:33:58 [INFO] aiogram.event - Update id=521253784 is handled. Duration 468 ms by bot id=8686261962
+18:34:04 [INFO] aiogram.event - Update id=521253785 is handled. Duration 280 ms by bot id=8686261962
+18:34:05 [INFO] aiogram.event - Update id=521253786 is handled. Duration 92 ms by bot id=8686261962
+18:34:07 [INFO] aiogram.event - Update id=521253787 is handled. Duration 172 ms by bot id=8686261962
+18:34:08 [INFO] aiogram.event - Update id=521253788 is handled. Duration 563 ms by bot id=8686261962
+18:34:30 [INFO] aiogram.event - Update id=521253789 is handled. Duration 454 ms by bot id=8686261962
+18:34:34 [INFO] aiogram.event - Update id=521253790 is handled. Duration 500 ms by bot id=8686261962
+18:34:56 [INFO] aiogram.event - Update id=521253791 is handled. Duration 469 ms by bot id=8686261962
+18:35:32 [INFO] aiogram.event - Update id=521253792 is handled. Duration 516 ms by bot id=8686261962
+18:35:34 [INFO] aiogram.event - Update id=521253793 is handled. Duration 94 ms by bot id=8686261962
+18:35:36 [INFO] aiogram.event - Update id=521253794 is handled. Duration 155 ms by bot id=8686261962
+18:35:37 [INFO] aiogram.event - Update id=521253795 is handled. Duration 750 ms by bot id=8686261962
+18:35:47 [INFO] aiogram.event - Update id=521253796 is handled. Duration 281 ms by bot id=8686261962
+18:35:54 [INFO] aiogram.event - Update id=521253797 is handled. Duration 343 ms by bot id=8686261962
+18:35:58 [INFO] aiogram.event - Update id=521253798 is handled. Duration 202 ms by bot id=8686261962
+18:37:22 [INFO] aiogram.event - Update id=521253799 is handled. Duration 391 ms by bot id=8686261962
+18:37:27 [INFO] aiogram.event - Update id=521253800 is handled. Duration 108 ms by bot id=8686261962
+18:37:29 [INFO] aiogram.event - Update id=521253801 is handled. Duration 155 ms by bot id=8686261962
+18:37:32 [INFO] aiogram.event - Update id=521253802 is handled. Duration 704 ms by bot id=8686261962
+18:37:42 [INFO] aiogram.event - Update id=521253803 is handled. Duration 438 ms by bot id=8686261962
+18:38:16 [INFO] aiogram.event - Update id=521253804 is handled. Duration 233 ms by bot id=8686261962
+18:38:29 [INFO] aiogram.event - Update id=521253805 is handled. Duration 170 ms by bot id=8686261962
+18:38:46 [INFO] aiogram.event - Update id=521253806 is handled. Duration 375 ms by bot id=8686261962
+18:38:47 [INFO] aiogram.event - Update id=521253807 is handled. Duration 171 ms by bot id=8686261962
+18:38:48 [INFO] aiogram.event - Update id=521253808 is handled. Duration 155 ms by bot id=8686261962
+18:38:51 [INFO] aiogram.event - Update id=521253809 is handled. Duration 468 ms by bot id=8686261962
+18:39:11 [INFO] aiogram.event - Update id=521253810 is handled. Duration 422 ms by bot id=8686261962
+18:40:25 [INFO] aiogram.event - Update id=521253811 is handled. Duration 266 ms by bot id=8686261962
+18:40:34 [INFO] aiogram.event - Update id=521253812 is handled. Duration 172 ms by bot id=8686261962
+18:40:44 [INFO] aiogram.event - Update id=521253813 is handled. Duration 296 ms by bot id=8686261962
+18:40:46 [INFO] security - ⚠️ Ticket limit: user 8537791801 (5 tickets today)
+18:40:46 [INFO] aiogram.event - Update id=521253814 is handled. Duration 108 ms by bot id=8686261962
+00:11:13 [INFO] aiogram.event - Update id=521253815 is handled. Duration 155 ms by bot id=8686261962
+00:11:16 [INFO] aiogram.event - Update id=521253816 is handled. Duration 92 ms by bot id=8686261962
+00:11:17 [INFO] aiogram.event - Update id=521253817 is handled. Duration 125 ms by bot id=8686261962
+00:11:19 [INFO] aiogram.event - Update id=521253818 is handled. Duration 766 ms by bot id=8686261962
+00:11:22 [INFO] aiogram.event - Update id=521253819 is handled. Duration 250 ms by bot id=8686261962
+00:11:35 [INFO] aiogram.event - Update id=521253820 is handled. Duration 281 ms by bot id=8686261962
+00:11:37 [INFO] aiogram.event - Update id=521253821 is handled. Duration 157 ms by bot id=8686261962
+00:11:48 [INFO] aiogram.event - Update id=521253822 is handled. Duration 219 ms by bot id=8686261962
+00:11:56 [INFO] aiogram.event - Update id=521253823 is handled. Duration 125 ms by bot id=8686261962
+00:11:59 [INFO] aiogram.event - Update id=521253824 is handled. Duration 202 ms by bot id=8686261962
+00:12:03 [INFO] aiogram.event - Update id=521253825 is handled. Duration 250 ms by bot id=8686261962
+00:12:05 [INFO] aiogram.event - Update id=521253826 is handled. Duration 281 ms by bot id=8686261962
+00:12:08 [INFO] aiogram.event - Update id=521253827 is handled. Duration 109 ms by bot id=8686261962
+00:12:11 [INFO] aiogram.event - Update id=521253828 is handled. Duration 968 ms by bot id=8686261962
+00:12:25 [INFO] aiogram.event - Update id=521253829 is handled. Duration 218 ms by bot id=8686261962
+00:12:30 [INFO] aiogram.event - Update id=521253830 is handled. Duration 280 ms by bot id=8686261962
+00:12:34 [INFO] aiogram.event - Update id=521253831 is handled. Duration 234 ms by bot id=8686261962
+00:12:35 [INFO] aiogram.event - Update id=521253832 is handled. Duration 108 ms by bot id=8686261962
+00:12:36 [INFO] aiogram.event - Update id=521253833 is handled. Duration 344 ms by bot id=8686261962
+00:12:38 [INFO] aiogram.event - Update id=521253834 is handled. Duration 202 ms by bot id=8686261962
+00:12:46 [INFO] aiogram.event - Update id=521253835 is handled. Duration 250 ms by bot id=8686261962
+00:12:56 [INFO] aiogram.event - Update id=521253836 is handled. Duration 108 ms by bot id=8686261962
+00:12:58 [INFO] aiogram.event - Update id=521253837 is handled. Duration 155 ms by bot id=8686261962
+00:13:00 [INFO] aiogram.event - Update id=521253838 is handled. Duration 250 ms by bot id=8686261962
+00:13:00 [INFO] aiogram.event - Update id=521253840 is handled. Duration 359 ms by bot id=8686261962
+00:13:00 [INFO] aiogram.event - Update id=521253839 is handled. Duration 391 ms by bot id=8686261962
+00:13:41 [INFO] aiogram.event - Update id=521253841 is handled. Duration 406 ms by bot id=8686261962
+00:13:45 [INFO] aiogram.event - Update id=521253842 is handled. Duration 219 ms by bot id=8686261962
+00:13:47 [WARNING] __main__ - Notify user: Telegram server says - Forbidden: user is deactivated
+00:13:47 [INFO] aiogram.event - Update id=521253843 is handled. Duration 313 ms by bot id=8686261962
+00:13:48 [INFO] aiogram.event - Update id=521253844 is handled. Duration 218 ms by bot id=8686261962
+00:13:50 [INFO] aiogram.event - Update id=521253845 is handled. Duration 217 ms by bot id=8686261962
+18:19:06 [INFO] __main__ - LolzLoader Support Bot started
+18:19:06 [INFO] __main__ - Admins: 2 | Security: active
+18:19:06 [INFO] aiogram.dispatcher - Start polling
+18:19:06 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+18:19:52 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+18:19:52 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+18:20:03 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+08:40:47 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+08:40:47 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+08:40:59 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+08:44:39 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 121] Превышен таймаут семафора
+08:44:39 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+08:44:46 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+08:44:46 [WARNING] aiogram.dispatcher - Sleep for 1.348721 seconds and try again... (tryings = 1, bot id = 8686261962)
+08:44:48 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+08:44:48 [WARNING] aiogram.dispatcher - Sleep for 1.745061 seconds and try again... (tryings = 2, bot id = 8686261962)
+08:44:49 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+08:44:49 [WARNING] aiogram.dispatcher - Sleep for 2.458013 seconds and try again... (tryings = 3, bot id = 8686261962)
+08:44:52 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+08:44:52 [WARNING] aiogram.dispatcher - Sleep for 3.159840 seconds and try again... (tryings = 4, bot id = 8686261962)
+08:44:58 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+08:44:58 [WARNING] aiogram.dispatcher - Sleep for 4.100403 seconds and try again... (tryings = 5, bot id = 8686261962)
+08:45:02 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+08:45:02 [WARNING] aiogram.dispatcher - Sleep for 4.935768 seconds and try again... (tryings = 6, bot id = 8686261962)
+08:45:07 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+08:45:07 [WARNING] aiogram.dispatcher - Sleep for 5.047231 seconds and try again... (tryings = 7, bot id = 8686261962)
+08:45:23 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+08:45:23 [WARNING] aiogram.dispatcher - Sleep for 5.074950 seconds and try again... (tryings = 8, bot id = 8686261962)
+08:45:29 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+08:45:29 [WARNING] aiogram.dispatcher - Sleep for 5.053388 seconds and try again... (tryings = 9, bot id = 8686261962)
+08:45:34 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+08:45:34 [WARNING] aiogram.dispatcher - Sleep for 4.969080 seconds and try again... (tryings = 10, bot id = 8686261962)
+08:45:39 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+08:45:39 [WARNING] aiogram.dispatcher - Sleep for 5.076628 seconds and try again... (tryings = 11, bot id = 8686261962)
+08:45:44 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+08:45:44 [WARNING] aiogram.dispatcher - Sleep for 5.028433 seconds and try again... (tryings = 12, bot id = 8686261962)
+08:45:49 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+08:45:49 [WARNING] aiogram.dispatcher - Sleep for 4.972855 seconds and try again... (tryings = 13, bot id = 8686261962)
+08:46:05 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+08:46:05 [WARNING] aiogram.dispatcher - Sleep for 5.324673 seconds and try again... (tryings = 14, bot id = 8686261962)
+08:46:10 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+08:46:10 [WARNING] aiogram.dispatcher - Sleep for 4.822251 seconds and try again... (tryings = 15, bot id = 8686261962)
+08:46:15 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+08:46:15 [WARNING] aiogram.dispatcher - Sleep for 4.950243 seconds and try again... (tryings = 16, bot id = 8686261962)
+08:46:20 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+08:46:20 [WARNING] aiogram.dispatcher - Sleep for 5.059354 seconds and try again... (tryings = 17, bot id = 8686261962)
+08:46:25 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+08:46:25 [WARNING] aiogram.dispatcher - Sleep for 4.932221 seconds and try again... (tryings = 18, bot id = 8686261962)
+08:46:40 [INFO] aiogram.dispatcher - Connection established (tryings = 19, bot id = 8686261962)
+08:54:03 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+08:54:03 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+08:54:15 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+13:03:58 [INFO] __main__ - LolzLoader Support Bot started
+13:03:58 [INFO] __main__ - Admins: 2 | Security: active
+13:03:58 [INFO] aiogram.dispatcher - Start polling
+13:03:58 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+01:36:03 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 121] Превышен таймаут семафора
+01:36:03 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+01:36:25 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+01:36:25 [WARNING] aiogram.dispatcher - Sleep for 1.075935 seconds and try again... (tryings = 1, bot id = 8686261962)
+01:36:47 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+01:36:47 [WARNING] aiogram.dispatcher - Sleep for 1.504728 seconds and try again... (tryings = 2, bot id = 8686261962)
+01:37:09 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+01:37:09 [WARNING] aiogram.dispatcher - Sleep for 1.761901 seconds and try again... (tryings = 3, bot id = 8686261962)
+01:37:32 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+01:37:32 [WARNING] aiogram.dispatcher - Sleep for 2.428140 seconds and try again... (tryings = 4, bot id = 8686261962)
+01:37:56 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+01:37:56 [WARNING] aiogram.dispatcher - Sleep for 3.301892 seconds and try again... (tryings = 5, bot id = 8686261962)
+01:38:20 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+01:38:20 [WARNING] aiogram.dispatcher - Sleep for 4.403504 seconds and try again... (tryings = 6, bot id = 8686261962)
+01:38:46 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+01:38:46 [WARNING] aiogram.dispatcher - Sleep for 4.685704 seconds and try again... (tryings = 7, bot id = 8686261962)
+01:39:11 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+01:39:11 [WARNING] aiogram.dispatcher - Sleep for 4.930732 seconds and try again... (tryings = 8, bot id = 8686261962)
+01:39:37 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+01:39:37 [WARNING] aiogram.dispatcher - Sleep for 5.042540 seconds and try again... (tryings = 9, bot id = 8686261962)
+01:40:03 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+01:40:03 [WARNING] aiogram.dispatcher - Sleep for 4.989255 seconds and try again... (tryings = 10, bot id = 8686261962)
+01:40:29 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+01:40:29 [WARNING] aiogram.dispatcher - Sleep for 4.918098 seconds and try again... (tryings = 11, bot id = 8686261962)
+01:40:55 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+01:40:55 [WARNING] aiogram.dispatcher - Sleep for 4.958245 seconds and try again... (tryings = 12, bot id = 8686261962)
+01:41:21 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+01:41:21 [WARNING] aiogram.dispatcher - Sleep for 5.046378 seconds and try again... (tryings = 13, bot id = 8686261962)
+01:41:48 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+01:41:48 [WARNING] aiogram.dispatcher - Sleep for 5.052314 seconds and try again... (tryings = 14, bot id = 8686261962)
+01:42:14 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+01:42:14 [WARNING] aiogram.dispatcher - Sleep for 5.021939 seconds and try again... (tryings = 15, bot id = 8686261962)
+01:42:40 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+01:42:40 [WARNING] aiogram.dispatcher - Sleep for 5.242828 seconds and try again... (tryings = 16, bot id = 8686261962)
+01:43:06 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+01:43:06 [WARNING] aiogram.dispatcher - Sleep for 5.036590 seconds and try again... (tryings = 17, bot id = 8686261962)
+01:43:32 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+01:43:32 [WARNING] aiogram.dispatcher - Sleep for 5.234153 seconds and try again... (tryings = 18, bot id = 8686261962)
+01:43:59 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+01:43:59 [WARNING] aiogram.dispatcher - Sleep for 4.974042 seconds and try again... (tryings = 19, bot id = 8686261962)
+01:44:25 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+01:44:25 [WARNING] aiogram.dispatcher - Sleep for 4.956125 seconds and try again... (tryings = 20, bot id = 8686261962)
+01:44:51 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+01:44:51 [WARNING] aiogram.dispatcher - Sleep for 5.038742 seconds and try again... (tryings = 21, bot id = 8686261962)
+01:45:17 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+01:45:17 [WARNING] aiogram.dispatcher - Sleep for 5.060959 seconds and try again... (tryings = 22, bot id = 8686261962)
+01:45:43 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+01:45:43 [WARNING] aiogram.dispatcher - Sleep for 5.133160 seconds and try again... (tryings = 23, bot id = 8686261962)
+21:55:14 [INFO] __main__ - LolzLoader Support Bot started
+21:55:14 [INFO] __main__ - Admins: 2 | Security: active
+21:55:14 [INFO] aiogram.dispatcher - Start polling
+21:55:14 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+21:55:14 [INFO] aiogram.event - Update id=521253847 is handled. Duration 219 ms by bot id=8686261962
+21:55:14 [INFO] aiogram.event - Update id=521253848 is handled. Duration 203 ms by bot id=8686261962
+14:01:08 [INFO] __main__ - LolzLoader Support Bot started
+14:01:08 [INFO] __main__ - Admins: 2 | Security: active
+14:01:08 [INFO] aiogram.dispatcher - Start polling
+14:01:08 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+00:56:12 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+00:56:12 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+00:56:13 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Отказано в доступе]
+00:56:13 [WARNING] aiogram.dispatcher - Sleep for 1.324996 seconds and try again... (tryings = 1, bot id = 8686261962)
+00:56:15 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Отказано в доступе]
+00:56:15 [WARNING] aiogram.dispatcher - Sleep for 1.878459 seconds and try again... (tryings = 2, bot id = 8686261962)
+00:56:27 [INFO] aiogram.dispatcher - Connection established (tryings = 3, bot id = 8686261962)
+09:05:25 [INFO] __main__ - LolzLoader Support Bot started
+09:05:25 [INFO] __main__ - Admins: 2 | Security: active
+09:05:25 [INFO] aiogram.dispatcher - Start polling
+09:05:25 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+10:02:09 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+10:02:09 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+10:02:20 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+10:42:19 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+10:42:19 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+10:42:30 [INFO] aiogram.dispatcher - Connection established (tryings = 1, bot id = 8686261962)
+15:17:43 [INFO] aiogram.event - Update id=521253859 is handled. Duration 375 ms by bot id=8686261962
+16:17:38 [INFO] aiogram.event - Update id=521253860 is handled. Duration 156 ms by bot id=8686261962
+16:17:40 [INFO] aiogram.event - Update id=521253861 is handled. Duration 63 ms by bot id=8686261962
+16:17:40 [INFO] aiogram.event - Update id=521253862 is handled. Duration 62 ms by bot id=8686261962
+16:17:40 [INFO] aiogram.event - Update id=521253863 is handled. Duration 62 ms by bot id=8686261962
+16:17:40 [INFO] aiogram.event - Update id=521253864 is handled. Duration 62 ms by bot id=8686261962
+16:17:41 [INFO] security - ⚠️ Rate limit: user 8688855676 (6 msgs/10s)
+16:17:41 [INFO] aiogram.event - Update id=521253865 is handled. Duration 77 ms by bot id=8686261962
+16:17:41 [INFO] security - ⚠️ Rate limit: user 8688855676 (7 msgs/10s)
+16:17:41 [INFO] aiogram.event - Update id=521253866 is handled. Duration 77 ms by bot id=8686261962
+16:17:41 [INFO] security - ⚠️ Rate limit: user 8688855676 (8 msgs/10s)
+16:17:41 [INFO] aiogram.event - Update id=521253867 is handled. Duration 61 ms by bot id=8686261962
+16:17:41 [INFO] security - ⚠️ Rate limit: user 8688855676 (9 msgs/10s)
+16:17:41 [INFO] aiogram.event - Update id=521253868 is handled. Duration 61 ms by bot id=8686261962
+16:17:41 [INFO] security - ⚠️ Rate limit: user 8688855676 (10 msgs/10s)
+16:17:41 [INFO] aiogram.event - Update id=521253869 is handled. Duration 62 ms by bot id=8686261962
+16:17:41 [INFO] security - ⚠️ Rate limit: user 8688855676 (11 msgs/10s)
+16:17:41 [INFO] aiogram.event - Update id=521253870 is handled. Duration 61 ms by bot id=8686261962
+16:17:41 [INFO] security - ⚠️ Rate limit: user 8688855676 (12 msgs/10s)
+16:17:41 [INFO] aiogram.event - Update id=521253871 is handled. Duration 62 ms by bot id=8686261962
+16:17:42 [INFO] security - ⚠️ Rate limit: user 8688855676 (13 msgs/10s)
+16:17:42 [INFO] aiogram.event - Update id=521253872 is handled. Duration 63 ms by bot id=8686261962
+16:17:44 [INFO] security - ⚠️ Rate limit: user 8688855676 (14 msgs/10s)
+16:17:44 [INFO] aiogram.event - Update id=521253873 is handled. Duration 78 ms by bot id=8686261962
+16:17:55 [WARNING] security - ⏱ TEMP BAN: user 8688855676 for 300s | reason: flood (15 msgs in 30s)
+16:17:55 [INFO] aiogram.event - Update id=521253874 is handled. Duration 78 ms by bot id=8686261962
+16:18:01 [INFO] aiogram.event - Update id=521253875 is handled. Duration 141 ms by bot id=8686261962
+16:19:00 [INFO] aiogram.event - Update id=521253876 is handled. Duration 140 ms by bot id=8686261962
+16:22:47 [INFO] aiogram.dispatcher - Polling stopped for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+16:22:47 [INFO] aiogram.dispatcher - Polling stopped
+22:58:17 [INFO] __main__ - LolzLoader Support Bot started
+22:58:17 [INFO] __main__ - Admins: 2 | Security: active
+22:58:17 [INFO] aiogram.dispatcher - Start polling
+22:58:18 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+22:58:18 [INFO] aiogram.event - Update id=521253897 is handled. Duration 171 ms by bot id=8686261962
+22:58:18 [INFO] aiogram.event - Update id=521253898 is handled. Duration 171 ms by bot id=8686261962
+22:58:18 [INFO] aiogram.event - Update id=521253899 is handled. Duration 186 ms by bot id=8686261962
+22:58:18 [INFO] aiogram.event - Update id=521253896 is handled. Duration 311 ms by bot id=8686261962
+22:58:40 [INFO] aiogram.event - Update id=521253900 is handled. Duration 171 ms by bot id=8686261962
+22:58:41 [INFO] aiogram.event - Update id=521253901 is handled. Duration 78 ms by bot id=8686261962
+22:58:46 [INFO] aiogram.event - Update id=521253902 is handled. Duration 1078 ms by bot id=8686261962
+23:12:57 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+23:12:57 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+23:13:00 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+23:13:00 [WARNING] aiogram.dispatcher - Sleep for 1.301051 seconds and try again... (tryings = 1, bot id = 8686261962)
+23:13:02 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+23:13:02 [WARNING] aiogram.dispatcher - Sleep for 1.707275 seconds and try again... (tryings = 2, bot id = 8686261962)
+23:13:04 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+23:13:04 [WARNING] aiogram.dispatcher - Sleep for 2.119260 seconds and try again... (tryings = 3, bot id = 8686261962)
+23:13:06 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+23:13:06 [WARNING] aiogram.dispatcher - Sleep for 2.653710 seconds and try again... (tryings = 4, bot id = 8686261962)
+23:13:19 [INFO] aiogram.dispatcher - Connection established (tryings = 5, bot id = 8686261962)
+23:15:49 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+23:15:49 [WARNING] aiogram.dispatcher - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8686261962)
+23:41:07 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+23:41:07 [WARNING] aiogram.dispatcher - Sleep for 1.202212 seconds and try again... (tryings = 1, bot id = 8686261962)
+23:41:09 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+23:41:09 [WARNING] aiogram.dispatcher - Sleep for 1.454612 seconds and try again... (tryings = 2, bot id = 8686261962)
+23:41:11 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+23:41:11 [WARNING] aiogram.dispatcher - Sleep for 1.845738 seconds and try again... (tryings = 3, bot id = 8686261962)
+23:41:13 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+23:41:13 [WARNING] aiogram.dispatcher - Sleep for 2.352500 seconds and try again... (tryings = 4, bot id = 8686261962)
+23:41:16 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+23:41:16 [WARNING] aiogram.dispatcher - Sleep for 3.137565 seconds and try again... (tryings = 5, bot id = 8686261962)
+23:41:19 [ERROR] aiogram.dispatcher - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+23:41:19 [WARNING] aiogram.dispatcher - Sleep for 3.959067 seconds and try again... (tryings = 6, bot id = 8686261962)
+23:41:33 [INFO] aiogram.dispatcher - Connection established (tryings = 7, bot id = 8686261962)
+13:29:16 [INFO] __main__ - LolzLoader Support Bot started
+13:29:16 [INFO] __main__ - Admins: 2 | Security: active
+13:29:16 [INFO] aiogram.dispatcher - Start polling
+13:29:16 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+13:29:25 [INFO] aiogram.event - Update id=521253906 is handled. Duration 297 ms by bot id=8686261962
+13:29:41 [INFO] aiogram.event - Update id=521253907 is handled. Duration 531 ms by bot id=8686261962
+13:29:44 [INFO] aiogram.event - Update id=521253908 is handled. Duration 63 ms by bot id=8686261962
+13:29:55 [INFO] aiogram.event - Update id=521253909 is handled. Duration 186 ms by bot id=8686261962
+13:29:59 [INFO] aiogram.event - Update id=521253910 is handled. Duration 313 ms by bot id=8686261962
+13:30:01 [INFO] payments - Invoice created: #49986856 plan=pro_forever currency=USDT user=1716938900
+13:30:01 [INFO] aiogram.event - Update id=521253911 is handled. Duration 328 ms by bot id=8686261962
+13:33:13 [INFO] __main__ - LolzLoader Support Bot started
+13:33:13 [INFO] __main__ - Admins: 2 | Security: active
+13:33:13 [INFO] aiogram.dispatcher - Start polling
+13:33:14 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
+13:42:57 [INFO] __main__ - LolzLoader Support Bot started
+13:42:57 [INFO] __main__ - Admins: 2 | Security: active
+13:42:57 [INFO] aiogram.dispatcher - Start polling
+13:42:57 [INFO] aiogram.dispatcher - Run polling for bot @LolzSupportBot id=8686261962 - 'LolzSupport'
